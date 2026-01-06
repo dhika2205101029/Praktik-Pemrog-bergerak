@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Praktik">
+
+        <!-- MAIN ACTIVITY -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MODUL 2 ACTIVITIES -->
+        <activity android:name=".modul2.LinearLayoutActivity" />
+        <activity android:name=".modul2.RelativeLayoutActivity" />
+        <activity android:name=".modul2.GridViewActivity" />
+        <activity android:name=".modul2.Tugas2Activity" />
+
+        <!--    modul 3    -->
+        <activity android:name=".modul3.LatihanStyleActivity" />
+        <activity android:name=".modul3.LatihanThemeActivity" />
+        <activity android:name=".modul3.Tugas3Activity" />
+
+        <!--   modul 4     -->
+        <activity android:name=".modul4.LatihanMainActivity"/>
+        <activity android:name=".modul4.LatihanSecondActivity"/>
+        <activity android:name=".modul4.Tugas4Activity"/>
+
+        <!--   modul 5     -->
+        <activity android:name=".modul5.LatihanMainActivity"/>
+        <activity android:name=".modul5.LatihanSecondActivity"/>
+        <activity android:name=".modul5.CircleAreaActivity"/>
+        <activity android:name=".modul5.Tugas5Activity"/>
+
+        <!--  modul 6      -->
+
+        <activity android:name=".tugas_room.ui.StudentRoomActivity"/>
+
+
+    </application>
+
+</manifest>

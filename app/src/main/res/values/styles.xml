@@ -1,0 +1,13 @@
+<resources>
+
+    <style name="GreenText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#4CAF50</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="BlueButton">
+        <item name="android:backgroundTint">#2196F3</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

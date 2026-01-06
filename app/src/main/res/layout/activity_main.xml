@@ -1,0 +1,214 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Modul 1–5 -->
+        <Button
+            android:id="@+id/btnModul1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 1" />
+
+        <Button
+            android:id="@+id/btnModul2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 2" />
+
+        <Button
+            android:id="@+id/btnLatihanStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Style Modul 3" />
+
+        <Button
+            android:id="@+id/btnLatihanTheme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Theme Modul 3" />
+
+        <Button
+            android:id="@+id/btnTugasModul3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 3" />
+
+        <Button
+            android:id="@+id/btnLatihanMainActivity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Main Modul 4" />
+
+        <Button
+            android:id="@+id/btnLatihanSecondActivity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Second Modul 4" />
+
+        <Button
+            android:id="@+id/btnTugasModul4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 4" />
+
+        <Button
+            android:id="@+id/btnLatihanModul5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Main Modul 5" />
+
+        <Button
+            android:id="@+id/btnLatihanSecondModul5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Second Modul 5" />
+
+        <Button
+            android:id="@+id/btnTugasModul5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 5" />
+
+        <Button
+            android:id="@+id/btnCircleArea"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Circle Area Modul 5" />
+
+        <!-- Modul 6: Latihan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Modul 6"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnLatihanFirstFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan First Fragment"/>
+
+        <Button
+            android:id="@+id/btnLatihanSecondFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Second Fragment"/>
+
+        <Button
+            android:id="@+id/btnLatihanThirdFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Third Fragment"/>
+
+        <Button
+            android:id="@+id/btnLatihanFourthFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latihan Fourth Fragment"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Modul 6"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnTugasFirstFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas First Fragment"/>
+
+        <Button
+            android:id="@+id/btnTugasSecondFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Second Fragment"/>
+
+        <Button
+            android:id="@+id/btnTugasThirdFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tugas Third Fragment"/>
+
+        <!-- Fragment container -->
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginTop="16dp"
+            android:background="#EEE"/>
+
+        <!-- Modul 7: Student CRUD -->
+        <EditText
+            android:id="@+id/etNama"
+            android:hint="Nama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/etUsia"
+            android:hint="Usia"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:id="@+id/btnSimpan"
+            android:text="Simpan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Modul 8 - Web Service -->
+        <EditText
+            android:id="@+id/etApiName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan Nama"/>
+
+        <!-- Tambahkan EditText untuk umur API -->
+        <EditText
+            android:id="@+id/etApiAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan Usia"
+            android:inputType="number"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btnSendData"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kirim Data"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnFetchData"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ambil Data"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvApiResponse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Respons muncul di sini"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
